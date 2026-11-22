@@ -29,10 +29,10 @@ py315 = ["py315", "test"]
 [dependencies]
 
 [pypi-dependencies]
-pfund-blocks = ">=0.0.4"
+pfund-blocks = ">=0.0.7"
 
 [feature.optional.pypi-dependencies]
-pfeed-bybit = ">=0.0.2"
+pfeed-bybit = ">=0.0.3"
 
 [feature.dev.pypi-dependencies]
 pfund-bybit = { path = ".", editable = true }

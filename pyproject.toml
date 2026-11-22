@@ -8,11 +8,11 @@ authors = [
 ]
 requires-python = ">=3.13"
 dependencies = [
-    "pfund-blocks>=0.0.4",
+    "pfund-blocks>=0.0.7",
 ]
 
 [project.optional-dependencies]
-data = ["pfeed-bybit>=0.0.2"]
+data = ["pfeed-bybit>=0.0.3"]
 
 [project.entry-points."pfund.venues"]
 bybit = "pfund_bybit:Bybit"
@@ -23,7 +23,7 @@ exclude-newer = "0 days"
 exclude-newer-package = { uv_build = false, pfund-blocks = false }
 
 [build-system]
-requires = ["uv_build>=0.13.7,<0.14.0"]
+requires = ["uv_build>=0.13.9,<0.14.0"]
 build-backend = "uv_build"
 
 [tool.pytest]
