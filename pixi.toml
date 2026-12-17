@@ -4,7 +4,7 @@ channels = ["conda-forge"]
 name = "pfund-bybit"
 platforms = ["osx-arm64", "linux-aarch64", "linux-64", "win-64"]
 # NOTE: should match with setup-pixi in ci.yml
-requires-pixi = ">=0.84.1"
+requires-pixi = ">=0.86.0"
 # FIXME: set it back to "14 days" when the package is stable
 exclude-newer = "0d"
 
@@ -29,16 +29,16 @@ py315 = ["py315", "test"]
 [dependencies]
 
 [pypi-dependencies]
-pfund-blocks = ">=0.0.7"
+pfund-blocks = ">=0.0.8"
 
 [feature.optional.pypi-dependencies]
-pfeed-bybit = ">=0.0.3"
+pfeed-bybit = ">=0.0.4"
 
 [feature.dev.pypi-dependencies]
 pfund-bybit = { path = ".", editable = true }
 # pfund-blocks = { path = "../../../pfund-blocks", editable = true }  # TEMP
-afterpython = ">=0.5.3"
-pybit = ">=5.17.0"
+afterpython = ">=0.5.6"
+pybit = ">=5.18.0"
 
 [feature.test.pypi-dependencies]
 pfund-bybit = { path = ".", editable = true }
